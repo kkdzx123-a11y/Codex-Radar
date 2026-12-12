@@ -67,7 +67,7 @@
         "分别查看最后检查时间、原帖时间和预计重置时间。",
         [
           "看最近一次检查",
-          "Codex Radar 每分钟检查一次 Codex Resets 收录的公开消息。上次检查时间表示成功读取数据的时刻，来源收录新帖也需要时间。"
+          "Codex Radar 每分钟检查一次公开消息源。上次检查时间表示成功读取数据的时刻，来源收录新帖也需要时间。"
         ],
         [
           "遇到同步延迟",
@@ -148,7 +148,7 @@
         "分別查看最後檢查時間、發文時間與預計重置時間。",
         [
           "查看最近一次檢查",
-          "Codex Radar 每分鐘檢查一次 Codex Resets 收錄的公開消息。上次檢查代表成功讀取資料的時間，來源收錄新文也需要時間。"
+          "Codex Radar 每分鐘檢查一次公開消息來源。上次檢查代表成功讀取資料的時間，來源收錄新文也需要時間。"
         ],
         [
           "遇到同步延遲",
@@ -229,7 +229,7 @@
         "Compare the last check, the post time and the expected reset.",
         [
           "Check the timestamp",
-          "Codex Radar checks the Codex Resets feed every minute. Last check shows the last successful read. A new post may take longer to appear in the feed."
+          "Codex Radar checks the public message feed every minute. Last check shows the last successful read. A new post may take longer to appear in the feed."
         ],
         [
           "When sync is delayed",

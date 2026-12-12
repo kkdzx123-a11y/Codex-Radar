@@ -404,8 +404,7 @@ function PageTools({ locale }: { locale: Locale }) {
 function Footer({locale}:{locale:Locale}) {
   return <footer className="orbit-footer">
     <span>© Codex Radar · {locale==='en'?'Unofficial · Account availability may vary.':locale==='zh-CN'?'非官方追踪 · 个人额度以账户显示为准':'非官方追蹤 · 個人額度以帳戶顯示為準'}</span>
-    <span><a href="https://codex-resets.com/" target="_blank" rel="noreferrer">Codex Resets <ArrowUpRight size={13} /></a>
-    <a href="https://github.com/kkdzx123-a11y/Codex-Radar" target="_blank" rel="noreferrer">GitHub <ArrowUpRight size={13}/></a></span>
+    <span><a href="https://github.com/kkdzx123-a11y/Codex-Radar" target="_blank" rel="noreferrer">GitHub <ArrowUpRight size={13}/></a></span>
   </footer>;
 }
 
