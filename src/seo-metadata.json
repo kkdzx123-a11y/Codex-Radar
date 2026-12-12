@@ -1,0 +1,32 @@
+{
+  "en": {
+    "home": {
+      "title": "Codex Reset Time, Countdown & Alerts | Codex Radar",
+      "description": "Track confirmed and upcoming Codex usage resets with a live UTC countdown, original Tibo source posts, time-zone notes, verified history, and browser alerts."
+    },
+    "history": {
+      "title": "Codex Usage Reset History | Codex Radar",
+      "description": "Browse verified Codex reset history with original Tibo source posts, UTC timestamps, announced and confirmed outcomes, time-zone notes, and later corrections."
+    }
+  },
+  "zh-CN": {
+    "home": {
+      "title": "Codex 额度重置时间、倒计时与通知｜Codex Radar",
+      "description": "追踪 Codex 额度重置预告、北京时间倒计时、公开确认和储备额度。自动同步 Tibo 公开消息，提供原帖、历史记录和浏览器提醒。查看下一次重置的预计时间、消息来源和最近检查时间，区分普通重置与需要手动兑换的储备额度。倒计时归零仅代表预告时间已到，实际到账情况请以个人账户为准。本站独立运营，不代表 OpenAI。"
+    },
+    "history": {
+      "title": "Codex 历史额度重置记录与原帖｜Codex Radar",
+      "description": "浏览经过核对的 Codex 历史额度重置记录，包括 Tibo 公开原帖、北京时间换算、原始预告、确认状态、储备重置机会和后续修正。每条记录保留公开来源、目标时间、记录时间与结果说明，方便追溯不同轮次的额度变化和证据边界。本站按公开信息人工整理，不根据历史间隔自动预测下一次重置，也不代表 OpenAI 官方承诺。"
+    }
+  },
+  "zh-TW": {
+    "home": {
+      "title": "Codex 額度重置時間、倒數計時與通知｜Codex Radar",
+      "description": "追蹤 Codex 額度重置預告、台北時間倒數、公開確認和儲備額度。自動同步 Tibo 公開訊息，提供原文、歷史記錄和瀏覽器提醒。查看下一次重置的預計時間、訊息來源和最近檢查時間，區分普通重置與需要手動兌換的儲備額度。倒數歸零僅代表預告時間已到，實際到帳情況請以個人帳戶為準。本站獨立營運，不代表 OpenAI。"
+    },
+    "history": {
+      "title": "Codex 歷史額度重置記錄與原帖｜Codex Radar",
+      "description": "瀏覽經過核對的 Codex 歷史額度重置記錄，包括 Tibo 公開原帖、台北時間換算、原始預告、確認狀態、儲備重置機會和後續修正。每筆記錄保留公開來源、目標時間、記錄時間與結果說明，方便追溯不同輪次的額度變化和證據邊界。本站依公開資訊人工整理，不根據歷史間隔自動預測下一次重置，也不代表 OpenAI 官方承諾。"
+    }
+  }
+}

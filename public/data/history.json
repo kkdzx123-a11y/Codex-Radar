@@ -1,0 +1,994 @@
+[
+  {
+    "id": "done-2131602423676641488",
+    "targetAt": "2026-12-12T04:09:55.000Z",
+    "precision": "confirmed",
+    "originalTimezone": "UTC (X timestamp)",
+    "originalTimeText": "2026-12-12T04:09:55.000Z",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X",
+      "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
+      "url": "https://x.com/thsottiaux/status/2131602423676641488",
+      "postedAt": "2026-12-12T04:09:55.000Z",
+      "translation": "GPT-6.3 Astra 发布日快乐。重置已落地。"
+    },
+    "outcome": "as_announced",
+    "note": "Confirmation post time. Account availability may vary.",
+    "recordedAt": "2026-12-12T04:53:46.086Z",
+    "eventType": "reset",
+    "resetType": "reset",
+    "timeBasis": "confirmation"
+  },
+  {
+    "id": "plan-2131494304573215049",
+    "targetAt": "2026-12-12T04:00:00.000Z",
+    "precision": "estimated",
+    "originalTimezone": "UTC (X timestamp)",
+    "originalTimeText": "by 8pm PST",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X",
+      "text": "Reset lands by 8pm PST.",
+      "url": "https://x.com/thsottiaux/status/2131494304573215049",
+      "postedAt": "2026-12-11T21:00:18.000Z"
+    },
+    "outcome": "unverified",
+    "note": "The confirmation was posted after the deadline. Exact execution time unknown.",
+    "recordedAt": "2026-12-12T04:53:46.086Z",
+    "eventType": "announcement",
+    "resetType": "reset",
+    "timeBasis": "scheduled"
+  },
+  {
+    "id": "reset-2026-12-03-global-confirmed",
+    "targetAt": "2026-12-03T07:47:17.115Z",
+    "precision": "confirmed",
+    "originalTimezone": "UTC (X timestamp)",
+    "originalTimeText": "the reset is done",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "My dot just confirmed that the reset is done",
+      "translation": "我的 Dot 刚确认重置完成了。",
+      "url": "https://x.com/thsottiaux/status/2128395632465576043",
+      "postedAt": "2026-12-03T07:47:17.115Z"
+    },
+    "outcome": "as_announced",
+    "note": "This entry records when Tibo published the confirmation. The precise execution time was not published.",
+    "recordedAt": "2026-12-03T08:19:55.000Z",
+    "eventType": "reset",
+    "resetType": "reset",
+    "timeBasis": "confirmation"
+  },
+  {
+    "id": "reset-2026-12-03-eod-announced",
+    "targetAt": "2026-12-03T08:00:00.000Z",
+    "precision": "estimated",
+    "originalTimezone": "Relative date from X post; deadline estimated using PST from the quoted announcement",
+    "originalTimeText": "by EOD",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "Tomorrow, we reset again. … by EOD and not a specific time",
+      "translation": "明天会再重置一次，会在当天结束前，具体时刻先不定。",
+      "url": "https://x.com/thsottiaux/status/2127987172976529572",
+      "postedAt": "2026-12-02T04:44:12.784Z"
+    },
+    "outcome": "as_announced",
+    "note": "Using PST from the quoted announcement, the estimated deadline was December 3 at 08:00 UTC. Tibo posted the confirmation before that deadline. See the separate confirmation record.",
+    "recordedAt": "2026-12-02T06:26:46.000Z",
+    "eventType": "announcement",
+    "resetType": "reset",
+    "timeBasis": "estimated"
+  },
+  {
+    "id": "reset-2026-12-02-global-confirmed",
+    "targetAt": "2026-12-02T04:44:12.784Z",
+    "precision": "confirmed",
+    "originalTimezone": "UTC (X timestamp)",
+    "originalTimeText": "all done",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "Took a while longer to propagate, but all done.",
+      "translation": "生效花了稍久一些，不过已经完成。",
+      "url": "https://x.com/thsottiaux/status/2127987172976529572",
+      "postedAt": "2026-12-02T04:44:12.784Z"
+    },
+    "outcome": "as_announced",
+    "note": "This entry records when Tibo published the confirmation. The precise execution time was not published.",
+    "recordedAt": "2026-12-02T06:26:46.000Z",
+    "eventType": "reset",
+    "resetType": "reset",
+    "timeBasis": "confirmation"
+  },
+  {
+    "id": "reset-2026-12-02-global-announced",
+    "targetAt": "2026-12-02T00:00:00.000Z",
+    "precision": "estimated",
+    "originalTimezone": "PST (UTC-8)",
+    "originalTimeText": "tomorrow around 4pm PST",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "Global reset tomorrow around 4pm PST. We're so back",
+      "translation": "明天下午 4 点左右（PST）全局重置。我们回来了！",
+      "url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "postedAt": "2026-12-01T06:13:50.862Z"
+    },
+    "outcome": "as_announced",
+    "note": "The time shown is the original estimate. Tibo later reported that the reset had fully propagated, with the follow-up recorded separately.",
+    "recordedAt": "2026-12-01T06:29:23.000Z",
+    "eventType": "announcement",
+    "resetType": "reset",
+    "timeBasis": "estimated"
+  },
+  {
+    "id": "reset-2026-11-26-gpt-6-2-compensation-banked-received",
+    "targetAt": "2026-11-26T07:26:16.082Z",
+    "precision": "confirmed",
+    "originalTimezone": "UTC (X timestamp)",
+    "originalTimeText": "Banked reset is online",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "Banked reset is online",
+      "translation": "储备重置已到账",
+      "url": "https://x.com/thsottiaux/status/2125853628250599730",
+      "postedAt": "2026-11-26T07:26:16.082Z"
+    },
+    "outcome": "as_announced",
+    "note": "The archive records the time of Tibo’s confirmation post. Check your account for availability and expiry.",
+    "recordedAt": "2026-11-26T07:59:29.000Z",
+    "eventType": "banked",
+    "resetType": "banked",
+    "timeBasis": "confirmation"
+  },
+  {
+    "id": "reset-2026-11-26-gpt-6-2-compensation-banked-announced",
+    "targetAt": "2026-11-26T02:50:10.673Z",
+    "precision": "confirmed",
+    "originalTimezone": "UTC (X timestamp)",
+    "originalTimeText": "we’ll be adding one banked reset",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "we’ll be adding one banked reset for everyone on Go, Plus, Pro, and Business.",
+      "translation": "我们会向 Go、Plus、Pro 和 Business 用户各发放一次储备重置。",
+      "url": "https://x.com/thsottiaux/status/2125784147889393806",
+      "postedAt": "2026-11-26T02:50:10.673Z"
+    },
+    "outcome": "as_announced",
+    "note": "This announcement established the eligible plans and was followed by Tibo’s confirmation at 07:26 UTC on November 26. See the separate confirmation record.",
+    "recordedAt": "2026-11-26T04:58:16.000Z",
+    "eventType": "announcement",
+    "resetType": "banked",
+    "timeBasis": "announcement"
+  },
+  {
+    "id": "reset-2026-11-13-thursday-banked-observed",
+    "targetAt": "2026-11-13T10:57:25.352Z",
+    "precision": "confirmed",
+    "originalTimezone": "UTC (site observation record)",
+    "originalTimeText": "Site owner confirmed receipt",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X reply",
+      "text": "Thursday is feeling codexy to me. Perhaps also a good time for a banked reset.",
+      "translation": "我觉得周四很有 Codex 的感觉。也许也是来一次储备重置的好时机。",
+      "url": "https://x.com/thsottiaux/status/2120410480204525936",
+      "postedAt": "2026-11-11T06:57:08.000Z"
+    },
+    "outcome": "as_announced",
+    "note": "The site owner confirmed receipt of the Thursday banked reset. The archive uses the site’s observation-record time, not the backend delivery time or a redemption time.",
+    "recordedAt": "2026-11-13T10:57:25.352Z",
+    "eventType": "banked",
+    "resetType": "banked",
+    "timeBasis": "observation"
+  },
+  {
+    "id": "reset-2026-11-11-thursday-banked-hint",
+    "targetAt": "2026-11-11T06:57:08.000Z",
+    "precision": "confirmed",
+    "originalTimezone": "UTC (X timestamp)",
+    "originalTimeText": "Thursday",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X reply",
+      "text": "Thursday is feeling codexy to me. Perhaps also a good time for a banked reset.",
+      "translation": "我觉得周四很有 Codex 的感觉。也许也是来一次储备重置的好时机。",
+      "url": "https://x.com/thsottiaux/status/2120410480204525936",
+      "postedAt": "2026-11-11T06:57:08.000Z"
+    },
+    "outcome": "as_announced",
+    "note": "The tentative Thursday preview is retained. The site owner subsequently confirmed receipt on November 13; see the later banked-reset observation record.",
+    "recordedAt": "2026-11-11T07:39:27.403Z",
+    "eventType": "announcement",
+    "resetType": "banked",
+    "timeBasis": "announcement"
+  },
+  {
+    "id": "reset-2026-11-02-day28-banked-received",
+    "targetAt": "2026-11-01T23:27:20.000Z",
+    "precision": "confirmed",
+    "originalTimezone": "UTC (X timestamp)",
+    "originalTimeText": "Day 28/ Banked 2/2",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "Day 28/ Banked 2/2",
+      "translation": "第 28 天：储备重置，第 2 次／共 2 次。",
+      "url": "https://x.com/thsottiaux/status/2117035794678546764",
+      "postedAt": "2026-11-01T23:27:20.000Z"
+    },
+    "outcome": "as_announced",
+    "note": "Banked reset 2 of 2, assigned to series Day 28. The site owner confirmed both grants arrived. The date is the public post time, not the backend grant or redemption time. Eligibility and expiration are account-specific.",
+    "recordedAt": "2026-11-02T01:54:40.461Z",
+    "eventType": "banked",
+    "resetType": "banked",
+    "timeBasis": "confirmation"
+  },
+  {
+    "id": "reset-2026-11-01-day27-banked-received",
+    "targetAt": "2026-11-01T00:43:20.000Z",
+    "precision": "confirmed",
+    "originalTimezone": "UTC (X timestamp)",
+    "originalTimeText": "Banked 1/2",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "Banked 1/2",
+      "translation": "储备重置，第 1 次／共 2 次。",
+      "url": "https://x.com/thsottiaux/status/2116692529970311254",
+      "postedAt": "2026-11-01T00:43:20.000Z"
+    },
+    "outcome": "as_announced",
+    "note": "Banked reset 1 of 2, assigned to series Day 27. The site owner confirmed both grants arrived. The date is the public post time, not the backend grant or redemption time. Eligibility and expiration are account-specific.",
+    "recordedAt": "2026-11-02T01:54:40.461Z",
+    "eventType": "banked",
+    "resetType": "banked",
+    "timeBasis": "confirmation"
+  },
+  {
+    "id": "reset-2026-10-31-day27-28-banked-announced",
+    "targetAt": "2026-10-31T05:42:26.000Z",
+    "precision": "confirmed",
+    "originalTimezone": "UTC (X timestamp)",
+    "originalTimeText": "Next two days will be resets… banked…",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "Day 26/ You can now easily switch between multiple accounts on mobile, and coming soon to desktop too. Next two days will be resets… banked… do with this what you may 👀.",
+      "translation": "第 26 天：现在可以在手机端轻松切换多个账号，桌面端也即将支持。接下来两天会有重置……储备重置……你们看着安排吧 👀。",
+      "url": "https://x.com/thsottiaux/status/2116405414921384099",
+      "postedAt": "2026-10-31T05:42:26.000Z"
+    },
+    "outcome": "as_announced",
+    "note": "One announcement covers Day 27 and Day 28. Its archive date remains the original post time, not a grant time. Follow-up Banked 1/2 and Day 28/ Banked 2/2 posts are recorded separately, and the site owner has confirmed receipt of both. The original preview specified no eligibility or expiration.",
+    "recordedAt": "2026-10-31T11:23:35.738Z",
+    "eventType": "announcement",
+    "resetType": "banked",
+    "timeBasis": "announcement"
+  },
+  {
+    "id": "reset-2026-10-28-day23-confirmed",
+    "targetAt": "2026-10-28T06:29:38.000Z",
+    "precision": "confirmed",
+    "originalTimezone": "UTC (X timestamp)",
+    "originalTimeText": "And it's done.",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "And it's done. See you tomorrow for some good news.",
+      "translation": "完成了。明天见，还有一些好消息。",
+      "url": "https://x.com/thsottiaux/status/2115330127886463244",
+      "postedAt": "2026-10-28T06:29:38.000Z"
+    },
+    "previousAnnouncement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "Day 23/ Much requested iCloud Main & Calendar plugins. Just kidding, today is a reset. Still much requested though!",
+      "translation": "第 23 天：呼声很高的 iCloud 邮件与日历插件。开玩笑的，今天是重置日。不过大家确实期待已久！",
+      "url": "https://x.com/thsottiaux/status/2115273064481218829",
+      "postedAt": "2026-10-28T02:42:53.000Z"
+    },
+    "timingSource": {
+      "source": "Tibo (@thsottiaux) / X reply",
+      "text": "Lands by midnight PST.",
+      "translation": "将在 PST 午夜前落地。",
+      "url": "https://x.com/thsottiaux/status/2115273253711409208",
+      "postedAt": "2026-10-28T02:43:38.000Z"
+    },
+    "announcedTargetAt": "2026-10-28T08:00:00.000Z",
+    "outcome": "as_announced",
+    "note": "Tibo quoted the Day 23 timing reply and confirmed the reset was done. The recorded time is the public confirmation timestamp, not the exact backend execution time. Eligible plans and usage windows were not specified; individual accounts may differ.",
+    "recordedAt": "2026-10-28T06:41:45.052Z",
+    "eventType": "reset",
+    "resetType": "reset",
+    "timeBasis": "confirmation"
+  },
+  {
+    "id": "reset-2026-10-26-day21-observed",
+    "targetAt": "2026-10-26T06:21:03.358Z",
+    "precision": "estimated",
+    "originalTimezone": "Site observation timestamp (UTC)",
+    "originalTimeText": "But today is a reset.",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "Day 21/ Wonder what happens the remaining seven days. But today is a reset.",
+      "translation": "第 21 天：不知道剩下七天会发生什么。不过今天是重置日。",
+      "url": "https://x.com/thsottiaux/status/2114588174249071102",
+      "postedAt": "2026-10-26T05:21:22.000Z"
+    },
+    "outcome": "as_announced",
+    "note": "The site owner confirmed restored usage on their own account. The recorded time is the site observation record time, not the exact reset time. Tibo’s post says today is a reset, without specifying an execution time, eligible plans or usage windows; no separate completion confirmation was found in this read.",
+    "recordedAt": "2026-10-26T06:21:03.358Z",
+    "eventType": "reset",
+    "resetType": "reset",
+    "timeBasis": "observation"
+  },
+  {
+    "id": "reset-2026-10-25-day20-confirmed",
+    "targetAt": "2026-10-25T06:06:16.000Z",
+    "precision": "confirmed",
+    "originalTimezone": "UTC (X timestamp)",
+    "originalTimeText": "It is all propagated.",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "It is all propagated. Enjoy some mad codexing tomorrow. Fun week ahead too.",
+      "translation": "已经全部生效了。明天尽情用 Codex 大干一场吧，接下来的一周也会很有意思。",
+      "url": "https://x.com/thsottiaux/status/2114237083652882932",
+      "postedAt": "2026-10-25T06:06:16.000Z"
+    },
+    "previousAnnouncement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "Day 20/ Rest and reset",
+      "translation": "第 20 天：休息一下，重置额度。",
+      "url": "https://x.com/thsottiaux/status/2114200152701575656",
+      "postedAt": "2026-10-25T03:39:31.000Z"
+    },
+    "timingSource": {
+      "source": "Tibo (@thsottiaux) / X reply",
+      "text": "By midnight PST",
+      "translation": "在 PST 午夜前。",
+      "url": "https://x.com/thsottiaux/status/2114200291319124163",
+      "postedAt": "2026-10-25T03:40:04.000Z"
+    },
+    "announcedTargetAt": "2026-10-25T08:00:00.000Z",
+    "outcome": "as_announced",
+    "note": "Tibo quoted the Day 20 timing reply and confirmed that the reset had fully propagated. The recorded time is the public confirmation timestamp, not the exact backend execution time. Eligible plans and usage windows were not separately specified.",
+    "recordedAt": "2026-10-25T06:22:19.542Z",
+    "eventType": "reset",
+    "resetType": "reset",
+    "timeBasis": "confirmation"
+  },
+  {
+    "id": "reset-2026-10-24-day18-observed",
+    "targetAt": "2026-10-23T17:58:13.332Z",
+    "precision": "estimated",
+    "originalTimezone": "Site observation timestamp (UTC)",
+    "originalTimeText": "Landing tomorrow before 10am PST together with a small ship.",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "Day 18/ Decisions API is GA, OpenResponses joined the Linux Foundation, we shipped some performance improvements and Uber is going all-in on codex & work. But yes… that’s a reset!",
+      "translation": "第 18 天：Decisions API 已正式可用，OpenResponses 加入了 Linux 基金会，我们发布了一些性能改进，Uber 正全面采用 Codex 与 Work。没错……又是一次额度重置！",
+      "url": "https://x.com/thsottiaux/status/2113492187770175603",
+      "postedAt": "2026-10-23T04:46:19.000Z"
+    },
+    "timingSource": {
+      "source": "Tibo (@thsottiaux) / X reply",
+      "text": "Landing tomorrow before 10am PST together with a small ship.",
+      "translation": "将在明天 PST 上午 10 点前落地，同时还会有一项小更新。",
+      "url": "https://x.com/thsottiaux/status/2113492502355562875",
+      "postedAt": "2026-10-23T04:47:34.000Z"
+    },
+    "announcedTargetAt": "2026-10-23T18:00:00.000Z",
+    "outcome": "as_announced",
+    "note": "The site owner verified restored usage. The archive time is the site observation record time, not the exact reset time. Tibo has not posted a separate completion confirmation.",
+    "recordedAt": "2026-10-23T17:58:13.332Z",
+    "eventType": "reset",
+    "resetType": "reset",
+    "timeBasis": "observation"
+  },
+  {
+    "id": "reset-2026-10-23-day17-observed",
+    "targetAt": "2026-10-22T19:10:42.948Z",
+    "precision": "estimated",
+    "originalTimezone": "Site observation timestamp (UTC)",
+    "originalTimeText": "Lands tomorrow before 10am PST.",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "Day 17/ Bet you thought we forgot, but no, it’s reset day today.\n\nAlso good time to remind you to get Daybreak Blue access, it only takes 15 mins and you don’t want to have to do it in the middle of an incident.",
+      "translation": "第 17 天：你们肯定以为我们忘了，但没有，今天是重置日。\n\n也趁这个机会提醒大家开通 Daybreak Blue 访问权限，只需要 15 分钟；你肯定不想在故障发生时才去办。",
+      "url": "https://x.com/thsottiaux/status/2113162277688070445",
+      "postedAt": "2026-10-22T06:55:22.000Z"
+    },
+    "timingSource": {
+      "source": "Tibo (@thsottiaux) / X reply",
+      "text": "Lands tomorrow before 10am PST.",
+      "translation": "将在明天 PST 上午 10 点前落地。",
+      "url": "https://x.com/thsottiaux/status/2113162413008884099",
+      "postedAt": "2026-10-22T06:55:54.000Z"
+    },
+    "announcedTargetAt": "2026-10-22T18:00:00.000Z",
+    "outcome": "as_announced",
+    "note": "The site owner verified restored usage. The archive time is the site’s observation record time, not the exact reset time. Tibo has not posted a separate completion confirmation.",
+    "recordedAt": "2026-10-22T19:10:42.948Z",
+    "eventType": "reset",
+    "resetType": "reset",
+    "timeBasis": "observation"
+  },
+  {
+    "id": "reset-2026-10-20-day15-confirmed",
+    "targetAt": "2026-10-20T06:33:48.000Z",
+    "precision": "confirmed",
+    "originalTimezone": "UTC (X timestamp)",
+    "originalTimeText": "and reset. Enjoy.",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "Day 15/ Nevermind, we're still cooking... and reset. Enjoy.",
+      "translation": "第 15 天：没事，我们还在继续忙活……额度也重置了。尽情使用吧。",
+      "url": "https://x.com/thsottiaux/status/2112432076767289678",
+      "postedAt": "2026-10-20T06:33:48.000Z"
+    },
+    "outcome": "as_announced",
+    "note": "The displayed time is the public post timestamp, not the exact backend execution time. Eligible plans and usage windows were not specified.",
+    "recordedAt": "2026-10-20T06:38:32.772Z",
+    "eventType": "reset",
+    "resetType": "reset",
+    "timeBasis": "confirmation"
+  },
+  {
+    "id": "reset-2026-10-17-day13-confirmed",
+    "targetAt": "2026-10-17T21:12:21.000Z",
+    "precision": "confirmed",
+    "originalTimezone": "UTC (X timestamp)",
+    "originalTimeText": "Done",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "Done",
+      "translation": "已完成。",
+      "url": "https://x.com/thsottiaux/status/2111566005684289735",
+      "postedAt": "2026-10-17T21:12:21.000Z"
+    },
+    "previousAnnouncement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "Day 13/ Le limit reset",
+      "translation": "第 13 天：额度重置。",
+      "url": "https://x.com/thsottiaux/status/2111492673890824348",
+      "postedAt": "2026-10-17T16:20:57.000Z"
+    },
+    "timingSource": {
+      "source": "Tibo (@thsottiaux) / X reply",
+      "text": "Landing sometime today by EOD PST",
+      "translation": "将在今天 PST 当天结束前的某个时候落地。",
+      "url": "https://x.com/thsottiaux/status/2111492738025959922",
+      "postedAt": "2026-10-17T16:21:13.000Z"
+    },
+    "announcedTargetAt": "2026-10-18T08:00:00.000Z",
+    "outcome": "as_announced",
+    "note": "The displayed time is the public confirmation time, not the exact backend execution time. The earlier EOD PST reply referred to October 17 in Pacific time; its estimated end-of-day boundary is October 18 at 08:00 UTC under literal PST, or 07:00 UTC if PDT was intended. Eligible plans and usage windows were not specified.",
+    "recordedAt": "2026-10-18T01:20:27.332Z",
+    "eventType": "reset",
+    "resetType": "reset",
+    "timeBasis": "confirmation"
+  },
+  {
+    "id": "reset-2026-10-15-day10-confirmed",
+    "targetAt": "2026-10-15T06:28:13.000Z",
+    "precision": "confirmed",
+    "originalTimezone": "UTC (X timestamp)",
+    "originalTimeText": "Done and dusted",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "Done and dusted",
+      "translation": "已经搞定。",
+      "url": "https://x.com/thsottiaux/status/2110618732666257557",
+      "postedAt": "2026-10-15T06:28:13.000Z"
+    },
+    "previousAnnouncement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "The reports of my reset button being lost are greatly exaggerated\n\nDay 10/ Reset",
+      "translation": "说我的重置按钮丢了，实在是夸大其词。\n\n第 10 天：重置。",
+      "url": "https://x.com/thsottiaux/status/2110595484180214059",
+      "postedAt": "2026-10-15T04:55:51.000Z"
+    },
+    "timingSource": {
+      "source": "Tibo (@thsottiaux) / X reply",
+      "text": "Landing within the next 2 hours",
+      "translation": "将在未来两小时内落地。",
+      "url": "https://x.com/thsottiaux/status/2110595554036400151",
+      "postedAt": "2026-10-15T04:56:07.000Z"
+    },
+    "announcedTargetAt": "2026-10-15T06:56:07.000Z",
+    "outcome": "as_announced",
+    "note": "The displayed time is the public confirmation time, not the exact backend execution time. The earlier estimated deadline was October 15 at 06:56 UTC. Eligible plans and usage windows were not specified.",
+    "recordedAt": "2026-10-15T06:44:24.703Z",
+    "eventType": "reset",
+    "resetType": "reset",
+    "timeBasis": "confirmation"
+  },
+  {
+    "id": "reset-2026-10-13-day8-global",
+    "targetAt": "2026-10-13T05:06:06.000Z",
+    "precision": "confirmed",
+    "originalTimezone": "UTC (X timestamp)",
+    "originalTimeText": "It's done.",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "What would you like with your side of reset? It's done.",
+      "translation": "重置这份配菜，你还想搭点什么？已经完成了。",
+      "url": "https://x.com/thsottiaux/status/2109873287853707513",
+      "postedAt": "2026-10-13T05:06:06.000Z"
+    },
+    "timingSource": {
+      "source": "Tibo (@thsottiaux) / X reply",
+      "text": "Global reset landing by EOD PST time. Enjoy",
+      "translation": "全局重置将在 PST 当天结束前落地，尽情使用吧。",
+      "url": "https://x.com/thsottiaux/status/2109812360596865224",
+      "postedAt": "2026-10-13T01:03:00.000Z"
+    },
+    "outcome": "as_announced",
+    "note": "The displayed time is the public confirmation post time, not the exact backend execution time. The earlier countdown used an estimated deadline of October 13 at 08:00 UTC under literal PST. Eligible plans and usage windows were not separately specified.",
+    "recordedAt": "2026-10-13T07:43:54.392Z",
+    "previousAnnouncement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "Day 8/ Reset",
+      "translation": "第 8 天：重置。",
+      "url": "https://x.com/thsottiaux/status/2109812216212099456",
+      "postedAt": "2026-10-13T01:03:00.000Z"
+    },
+    "announcedTargetAt": "2026-10-13T08:00:00.000Z",
+    "eventType": "reset",
+    "resetType": "reset",
+    "timeBasis": "confirmation"
+  },
+  {
+    "id": "reset-2026-10-11-global-confirmed",
+    "targetAt": "2026-10-11T04:01:00.000Z",
+    "precision": "confirmed",
+    "originalTimezone": "UTC (X timestamp)",
+    "originalTimeText": "All propagated.",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "Put the reset in the bag. All propagated.",
+      "translation": "重置搞定，已全部生效。",
+      "url": "https://x.com/thsottiaux/status/2109132167112782291",
+      "postedAt": "2026-10-11T04:01:00.000Z"
+    },
+    "previousAnnouncement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "Global reset by EOD. May the tokens do good things for you.",
+      "translation": "将在当天结束前进行全局重置。愿这些 token 帮你做出好东西。",
+      "url": "https://x.com/thsottiaux/status/2109045392684032299",
+      "postedAt": "2026-10-10T22:16:00.000Z"
+    },
+    "outcome": "as_announced",
+    "note": "Tibo quoted the global-reset announcement and confirmed full propagation. The recorded time is the public confirmation time, to minute precision, not the backend execution time. The earlier EOD announcement did not specify a timezone. Neither post separately specifies eligible plans or usage windows. This does not confirm delivery of the earlier Day 3 banked reset.",
+    "recordedAt": "2026-10-11T04:46:58.457Z",
+    "eventType": "reset",
+    "resetType": "reset",
+    "timeBasis": "confirmation"
+  },
+  {
+    "id": "reset-2026-10-07-day3-banked",
+    "targetAt": "2026-10-07T19:19:00.000Z",
+    "precision": "estimated",
+    "originalTimezone": "PST (as written; EOD is not an exact time)",
+    "originalTimeText": "Will be there by EOD PST.",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post (excerpt)",
+      "text": "Loading a banked reset in everyone's paid accounts.",
+      "translation": "正在向所有付费账号发放一次储备重置。",
+      "url": "https://x.com/thsottiaux/status/2107913674593644711",
+      "postedAt": "2026-10-07T19:19:00.000Z"
+    },
+    "timingSource": {
+      "source": "Tibo (@thsottiaux) / X reply",
+      "text": "Will be there by EOD PST.",
+      "translation": "将在 PST 当天结束前到账。",
+      "url": "https://x.com/thsottiaux/status/2107913738791596286",
+      "postedAt": "2026-10-07T19:19:00.000Z"
+    },
+    "outcome": "unverified",
+    "note": "Announced on Day 3 to celebrate 40M active users across Codex and ChatGPT Work. The reply refers to October 7 in Pacific time. EOD is not an exact hour; PST may be literal UTC-8 or a loose reference to local PDT (UTC-7). No precise arrival time or completed delivery has been verified. Post timestamps are recorded to the minute. The archive uses the announcement time, not arrival time.",
+    "recordedAt": "2026-10-07T19:51:23.926Z",
+    "eventType": "announcement",
+    "resetType": "banked",
+    "timeBasis": "announcement"
+  },
+  {
+    "id": "reset-2026-10-07-day2-confirmed",
+    "targetAt": "2026-10-07T03:35:00.000Z",
+    "precision": "confirmed",
+    "originalTimezone": "UTC (X timestamp)",
+    "originalTimeText": "the reset has been processed",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post (excerpt)",
+      "text": "Therefore ... the reset has been processed. Enjoy!",
+      "translation": "因此……重置已经处理完成。尽情使用吧！",
+      "url": "https://x.com/thsottiaux/status/2107676072871600470",
+      "postedAt": "2026-10-07T03:35:00.000Z"
+    },
+    "outcome": "as_announced",
+    "note": "Tibo publicly confirmed that the reset had been processed following the Day 2 community vote. The archive uses the public confirmation time shown by X, recorded to the minute, not the exact backend execution time. The post does not specify eligible plans or whether weekly usage, the 5-hour window, or both were reset.",
+    "recordedAt": "2026-10-07T03:59:18.827Z",
+    "eventType": "reset",
+    "resetType": "reset",
+    "timeBasis": "confirmation"
+  },
+  {
+    "id": "reset-2026-10-02-global-paid-confirmed",
+    "targetAt": "2026-10-02T21:18:48.000Z",
+    "precision": "confirmed",
+    "originalTimezone": "UTC (X timestamp)",
+    "originalTimeText": "Reset all propagated. Enjoy.",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "Reset all propagated. Enjoy.",
+      "translation": "重置已全部生效，尽情使用吧。",
+      "url": "https://x.com/thsottiaux/status/2106131810921136451",
+      "postedAt": "2026-10-02T21:18:48.000Z"
+    },
+    "previousAnnouncement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "Global reset landing tomorrow 10am PST for all paid ChatGPT accounts. Apologies for the slow start with GPT-6.1 Sol, it's now back to running at expected speeds after the massive load spike in the first two days.",
+      "translation": "所有付费 ChatGPT 账号将于明天 PST 上午 10 点迎来全局重置。抱歉 GPT-6.1 Sol 起初运行较慢；在前两天的负载激增后，现在已恢复到预期速度。",
+      "url": "https://x.com/thsottiaux/status/2105843926221660585",
+      "postedAt": "2026-10-02T02:14:51.000Z"
+    },
+    "announcedTargetAt": "2026-10-02T18:00:00.000Z",
+    "outcome": "as_announced",
+    "note": "Tibo confirmed that the reset had fully propagated and quoted the earlier global-reset announcement for all paid ChatGPT accounts. The recorded time is the public confirmation post timestamp, not the exact backend completion time. The previous countdown used October 2 at 18:00 UTC under literal PST (17:00 UTC if local PDT was intended); the later confirmation post does not establish a delay.",
+    "recordedAt": "2026-10-03T04:51:00.369Z",
+    "eventType": "reset",
+    "resetType": "reset",
+    "timeBasis": "confirmation"
+  },
+  {
+    "id": "reset-2026-09-29-devday-banked-reported",
+    "targetAt": "2026-09-29T18:03:34.000Z",
+    "precision": "estimated",
+    "originalTimezone": "Not provided; X timestamp recorded in UTC",
+    "originalTimeText": "Full reset (Weekly + 5 hr)",
+    "announcement": {
+      "source": "Miggi (@cymiggi) / X reply with account screenshot",
+      "text": "Thank youuuuu",
+      "translation": "谢谢！",
+      "url": "https://x.com/cymiggi/status/2104995517663215727",
+      "postedAt": "2026-09-29T18:03:34.000Z"
+    },
+    "outcome": "unverified",
+    "note": "The archive uses the screenshot post timestamp, not the grant time. This is a user report, not a reset announcement from Tibo. Exact arrival time, availability across accounts and the DevDay attribution were not independently verified.",
+    "recordedAt": "2026-10-02T03:15:54.374Z",
+    "eventType": "banked",
+    "resetType": "banked",
+    "timeBasis": "announcement"
+  },
+  {
+    "id": "reset-2026-09-26-outage-observed",
+    "targetAt": "2026-09-26T00:07:13.000Z",
+    "precision": "estimated",
+    "originalTimezone": "Not provided; X timestamp recorded in UTC",
+    "originalTimeText": "we’ll reset usage limits",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "o yes… we’re back in action and we’ll reset usage limits for all paid users across codex and ChatGPT work\n\nsorry about the brief disruption!\n\n(and yes we have a special spare codex when things are down to help us out)",
+      "translation": "好耶……服务恢复了，我们将为 Codex 和 ChatGPT Work 的所有付费用户重置使用额度。\n\n抱歉造成这次短暂中断！\n\n（没错，出故障时我们有一个特别的备用 Codex 来帮忙。）",
+      "url": "https://x.com/thsottiaux/status/2103637477760311522",
+      "postedAt": "2026-09-26T00:07:13.000Z"
+    },
+    "outcome": "as_announced",
+    "note": "The outage-compensation reset was verified in practice on one account. The archive uses the announcement timestamp, not the execution time; completion across all accounts was not verified.",
+    "recordedAt": "2026-09-29T19:34:59.221Z",
+    "eventType": "reset",
+    "resetType": "reset",
+    "timeBasis": "announcement"
+  },
+  {
+    "id": "reset-2026-09-22-sol-luna-banked",
+    "targetAt": "2026-09-22T18:23:37.000Z",
+    "precision": "estimated",
+    "originalTimezone": "Not provided; X timestamp recorded in UTC",
+    "originalTimeText": "We are loading a banked reset",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X post",
+      "text": "And one more thing. We are loading a banked reset into all accounts of our Plus, Pro and Business users. Let's go!",
+      "translation": "还有一件事。我们正在向所有 Plus、Pro 和 Business 用户的账户装载一次储备重置。开始吧！",
+      "url": "https://x.com/thsottiaux/status/2102463847714247142",
+      "postedAt": "2026-09-22T18:23:37.000Z"
+    },
+    "outcome": "as_announced",
+    "note": "The date uses the announcement timestamp for archival purposes, not the arrival time. Availability was observed in one account by September 23; the exact arrival time and availability across all accounts remain unknown. The account's reset interface now shows an available banked reset, verified by the site owner. This observation is separate from Tibo's earlier public loading announcement. No exact arrival time was observed; the post timestamp is not the arrival time, and completion across all accounts has not been independently verified.",
+    "recordedAt": "2026-09-26T00:27:40.676Z",
+    "eventType": "banked",
+    "resetType": "banked",
+    "timeBasis": "announcement"
+  },
+  {
+    "id": "reset-2026-09-12-astra-confirmed",
+    "targetAt": "2026-09-12T08:09:17.000Z",
+    "precision": "confirmed",
+    "originalTimezone": "UTC (X timestamp)",
+    "originalTimeText": "Reset all propagated.",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X",
+      "text": "Reset all propagated. Sweet dreams.",
+      "translation": "重置已全部生效。祝好梦。",
+      "url": "https://x.com/thsottiaux/status/2098685367058612394",
+      "postedAt": "2026-09-12T08:09:17.000Z"
+    },
+    "outcome": "as_announced",
+    "note": "Tibo used completed wording and quoted the earlier Astra reset announcement. The record uses the public confirmation post timestamp, not an exact backend completion time. The earlier 07:00 UTC deadline was a provisional PDT interpretation of an unspecified timezone; the later confirmation post does not establish a delay.",
+    "recordedAt": "2026-09-19T22:44:07.715Z",
+    "eventType": "reset",
+    "resetType": "reset",
+    "timeBasis": "confirmation"
+  },
+  {
+    "id": "reset-2026-09-08-global-paid",
+    "targetAt": "2026-09-08T02:00:00.000Z",
+    "precision": "estimated",
+    "originalTimezone": "PST（按原文字面）；也可能泛指太平洋当地夏令时间 PDT",
+    "originalTimeText": "Lands around 6pm PST today.",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X（重置公告节选）",
+      "text": "We will do a global reset of the usage for all paid subscriptions so that you can keep enjoying Astra after burning through all of it doing fun 3D modeling in blender. The work week is about to start.\n\nLands around 6pm PST today.",
+      "translation": "我们将为所有付费订阅进行一次全局额度重置，让大家在 Blender 中做有趣的 3D 建模、用完额度后，还能继续享用 Astra。工作周即将开始。\n\n预计今天 PST 下午 6 点左右落地。",
+      "url": "https://x.com/thsottiaux/status/2097043464538264003",
+      "postedAt": "2026-09-07T19:24:57.000Z"
+    },
+    "outcome": "as_announced",
+    "note": "站长实际观察到自己的账号额度重置，因此记录为按预告落地，但这不能证明所有账号同步完成。目标时间按原帖 PST 字面换算为 2026-09-08 02:00 UTC；若 PST 泛指当地 PDT，则约为 01:00 UTC。原帖使用 around，精确执行时间未知。",
+    "recordedAt": "2026-09-12T03:42:11.310Z",
+    "eventType": "reset",
+    "resetType": "reset",
+    "timeBasis": "estimated"
+  },
+  {
+    "id": "reset-2026-09-04-astra-banked",
+    "targetAt": "2026-09-04T02:12:09.000Z",
+    "precision": "estimated",
+    "originalTimezone": "相对原帖发布时间",
+    "originalTimeText": "First one will land in ~ 3 hours",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X",
+      "text": "We will give one banked reset for every day you don't have access to Astra on your paid ChatGPT plan, starting today. Team is moving mountains to give access as fast as we can.\n\nFirst one will land in ~ 3 hours. There is still time to create your account if you don't have one.",
+      "translation": "从今天开始，在你的付费 ChatGPT 方案尚未获得 Astra 使用权限的每一天，我们都会提供一次可自行选择使用的储备重置机会。团队正在全力以赴，尽快开放访问权限。\n\n第一次将在大约 3 小时后到账。如果你还没有账号，现在仍有时间创建。",
+      "url": "https://x.com/thsottiaux/status/2095651088502591861",
+      "postedAt": "2026-09-03T23:12:09.000Z"
+    },
+    "outcome": "unverified",
+    "note": "原帖使用约 3 小时这一近似相对时间。本站以原帖发布时间加 3 小时，将 2026-09-04 02:12:09 UTC（北京时间/台北时间 10:12:09）作为档案与倒计时锚点，不代表精确到账时刻。banked reset 是到账后由用户自行选择使用的储备重置机会，并非系统在该时刻强制重置额度。原帖没有说明每日计算截止点、储备规则或到期方式。 本记录未独立确认首次到账结果。",
+    "recordedAt": "2026-09-08T02:39:50.000Z",
+    "eventType": "announcement",
+    "resetType": "banked",
+    "timeBasis": "estimated"
+  },
+  {
+    "id": "reset-2026-08-31-all-paid-confirmed",
+    "targetAt": "2026-08-31T02:29:25.000Z",
+    "precision": "confirmed",
+    "originalTimezone": "UTC（X 机器时间戳）",
+    "originalTimeText": "we have now reset usage for all paid subscriptions for ChatGPT Work and Codex",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X",
+      "text": "What I wanted to say yesterday is that we hit 25M active users and to celebrate we have now reset usage for all paid subscriptions for ChatGPT Work and Codex.\n\nSee you see for more news from The Reset Company.",
+      "translation": "我昨天想说的是，我们已经达到 2500 万活跃用户。为此庆祝，我们现在已经为 ChatGPT Work 和 Codex 的所有付费订阅重置了使用额度。\n\n关于 The Reset Company 的更多消息，回头见。",
+      "url": "https://x.com/thsottiaux/status/2094251180121854309",
+      "postedAt": "2026-08-31T02:29:25.000Z"
+    },
+    "outcome": "as_announced",
+    "note": "Tibo 使用完成式措辞，明确确认 ChatGPT Work 与 Codex 的所有付费订阅都已重置使用额度。记录时间采用确认帖发布时间；这是公开确认时间，不等同于后台实际执行时刻。",
+    "recordedAt": "2026-09-04T01:24:56.148Z",
+    "eventType": "reset",
+    "resetType": "reset",
+    "timeBasis": "confirmation"
+  },
+  {
+    "id": "reset-2026-08-29-230pm-pacific",
+    "targetAt": "2026-08-29T21:30:00.000Z",
+    "precision": "confirmed",
+    "originalTimezone": "PST in the reply; interpreted as Pacific local time (PDT, UTC−7 in August)",
+    "originalTimeText": "Landing 2:30pm PST",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X",
+      "text": "We are reseting usage for all paid users of Codex and ChatGPT Work. Please continue reading for an update on Codex usage limits.",
+      "translation": "我们正在为所有 Codex 与 ChatGPT Work 付费用户重置使用额度。请继续阅读 Codex 使用额度的更新说明。",
+      "url": "https://x.com/thsottiaux/status/2093801758665715784",
+      "postedAt": "2026-08-29T20:43:34.000Z"
+    },
+    "outcome": "as_announced",
+    "note": "Tibo 在主帖中表示正在为所有 Codex 与 ChatGPT Work 付费用户重置额度，并在作者回复中给出 2:30pm PST 的落地时间。本站按 8 月当地实际采用的 PDT（UTC−7）记录为 21:30 UTC；若严格按 PST 字面换算则晚一小时。未发现后续延期或修正。",
+    "recordedAt": "2026-08-31T00:25:34.468Z",
+    "eventType": "reset",
+    "resetType": "reset",
+    "timeBasis": "scheduled"
+  },
+  {
+    "id": "reset-2026-08-25-plus-five-hour-rollout",
+    "targetAt": "2026-08-25T14:36:59.198Z",
+    "precision": "estimated",
+    "originalTimezone": "Site observation timestamp (UTC)",
+    "originalTimeText": "Tomorrow",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X",
+      "text": "Tomorrow we will bring back the 5h limit for Plus accounts across ChatGPT Work and Codex. I had mentioned this a while ago, but then postponed it. This is necessary as (a) the 5h limit allows us to smoothen the load on our compute, allowing to keep the plan generous in terms of weekly usage and (b) users on the Plus plan are relatively casual and new users, but then also just accidentally eat through their whole weeks usage and then are confused, making it not a great experience. We are for the upcoming months keeping the 5h limit not enabled for Pro $100 and Pro $200 subscriptions.",
+      "translation": "Tibo 表示将为 ChatGPT Work 与 Codex 的 Plus 账户恢复 5 小时限制；Pro $100 和 Pro $200 订阅未来几个月暂不启用。",
+      "url": "https://x.com/thsottiaux/status/2092058556707344708",
+      "postedAt": "2026-08-25T01:16:43.000Z"
+    },
+    "outcome": "as_announced",
+    "note": "随后部分用户的 Plus 账号观察到新重置和 5 小时窗口，但没有公开的统一落地时刻。targetAt 采用本站观察记录时间，仅作为档案排序锚点，不代表全量生效时间。",
+    "recordedAt": "2026-08-27T16:53:58.779Z",
+    "eventType": "rule_change",
+    "resetType": "reset",
+    "timeBasis": "observation"
+  },
+  {
+    "id": "reset-2026-08-24-around-2pm-pst",
+    "targetAt": "2026-08-23T22:00:00.000Z",
+    "precision": "estimated",
+    "originalTimezone": "PST（UTC−8，按原文）",
+    "originalTimeText": "around 2pm PST tomorrow",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X",
+      "text": "Reset will land around 14pm PST tomorrow. (Meant 2pm obviously.)",
+      "translation": "重置预计于明天 PST 下午 2 点左右到来。",
+      "url": "https://x.com/thsottiaux/status/2091412393368945027",
+      "postedAt": "2026-08-23T06:29:05.000Z"
+    },
+    "outcome": "as_announced",
+    "note": "站长实际观察到这次重置已经落地，但 Tibo 没有另发公开确认帖。目标时间按原文 PST 字面换算；若 PST 是对太平洋夏令时间的泛称，则可能早一小时。原帖的 14pm 随后被作者纠正为 2pm。",
+    "recordedAt": "2026-08-25T14:36:59.198Z",
+    "eventType": "reset",
+    "resetType": "reset",
+    "timeBasis": "estimated"
+  },
+  {
+    "id": "reset-2026-08-22-banked",
+    "targetAt": "2026-08-22T00:50:36.000Z",
+    "precision": "confirmed",
+    "originalTimezone": "UTC（X 机器时间戳）",
+    "originalTimeText": "The banked reset has landed",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X",
+      "text": "The banked reset has landed, I repeat, the banked reset has landed.",
+      "translation": "储备重置已经到账。",
+      "url": "https://x.com/thsottiaux/status/2090964822422949999",
+      "postedAt": "2026-08-22T00:50:36.000Z"
+    },
+    "outcome": "as_announced",
+    "note": "面向 ChatGPT Work 与 Codex 的付费用户。这是 banked reset，需要用户在支持的客户端中自行使用；该帖是到账确认，记录时间采用确认帖发布时间。",
+    "recordedAt": "2026-08-23T14:02:24.322Z",
+    "eventType": "banked",
+    "resetType": "banked",
+    "timeBasis": "confirmation"
+  },
+  {
+    "id": "reset-2026-08-13-next-hour",
+    "targetAt": "2026-08-13T02:01:37.000Z",
+    "precision": "estimated",
+    "originalTimezone": "相对原帖发布时间",
+    "originalTimeText": "Landing in the next hour or so",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X",
+      "text": "Enjoy a nice reset everyone. Landing in the next hour or so, go /fast.",
+      "translation": "大家享受这次重置吧，预计在接下来一小时左右到来。",
+      "url": "https://x.com/thsottiaux/status/2087706104814023111",
+      "postedAt": "2026-08-13T01:01:37.000Z"
+    },
+    "outcome": "unverified",
+    "note": "原帖只给出“接下来一小时左右”的相对时间。目标时间按原帖发布时间加一小时记录，不代表精确落地时刻；未找到独立的落地确认帖。",
+    "recordedAt": "2026-08-23T14:02:24.322Z",
+    "eventType": "announcement",
+    "resetType": "reset",
+    "timeBasis": "estimated"
+  },
+  {
+    "id": "reset-2026-07-29-sol",
+    "targetAt": "2026-07-29T04:09:02.000Z",
+    "precision": "confirmed",
+    "originalTimezone": "UTC（X 机器时间戳）",
+    "originalTimeText": "I've reset usage limits",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X",
+      "text": "I've reset usage limits for all ChatGPT Work and Codex users.",
+      "translation": "我已经为所有 ChatGPT Work 和 Codex 用户重置了使用额度。",
+      "url": "https://x.com/thsottiaux/status/2082317452755751098",
+      "postedAt": "2026-07-29T04:09:02.000Z"
+    },
+    "outcome": "as_announced",
+    "note": "原帖明确使用完成时态，适用范围为所有 ChatGPT Work 与 Codex 用户。因没有另行给出落地时间，记录时间采用该确认帖发布时间。",
+    "recordedAt": "2026-08-23T14:02:24.322Z",
+    "eventType": "reset",
+    "resetType": "reset",
+    "timeBasis": "confirmation"
+  },
+  {
+    "id": "reset-2026-07-28-paid-users",
+    "targetAt": "2026-07-28T03:09:23.000Z",
+    "precision": "confirmed",
+    "originalTimezone": "UTC（X 机器时间戳）",
+    "originalTimeText": "have been reset",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X",
+      "text": "The usage limits have been reset for all paid users of Codex and ChatGPT Work.",
+      "translation": "所有 Codex 与 ChatGPT Work 付费用户的使用额度已经重置。",
+      "url": "https://x.com/thsottiaux/status/2081940052154933696",
+      "postedAt": "2026-07-28T03:09:23.000Z"
+    },
+    "outcome": "as_announced",
+    "note": "这是此前“几小时后回来处理”的后续确认帖。记录时间采用确认帖发布时间，适用范围为付费用户。",
+    "recordedAt": "2026-08-23T14:02:24.322Z",
+    "eventType": "reset",
+    "resetType": "reset",
+    "timeBasis": "confirmation"
+  },
+  {
+    "id": "reset-2026-07-26-outage",
+    "targetAt": "2026-07-25T19:17:12.000Z",
+    "precision": "confirmed",
+    "originalTimezone": "UTC（X 机器时间戳）",
+    "originalTimeText": "We have reset usage limits",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X",
+      "text": "We have reset usage limits for all Codex and ChatGPT Work users.",
+      "translation": "我们已经为所有 Codex 与 ChatGPT Work 用户重置了使用额度。",
+      "url": "https://x.com/thsottiaux/status/2081096447718723984",
+      "postedAt": "2026-07-25T19:17:12.000Z"
+    },
+    "outcome": "as_announced",
+    "note": "Tibo 将这次重置与此前发生的近乎全球性服务中断联系起来。原帖明确表示重置已经完成，记录时间采用发帖时间。",
+    "recordedAt": "2026-08-23T14:02:24.322Z",
+    "eventType": "reset",
+    "resetType": "reset",
+    "timeBasis": "confirmation"
+  },
+  {
+    "id": "reset-2026-07-22-next-hour",
+    "targetAt": "2026-07-21T17:47:15.000Z",
+    "precision": "estimated",
+    "originalTimezone": "相对原帖发布时间",
+    "originalTimeText": "Lands in the next hour",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X",
+      "text": "New day, new usage reset for paid users of Codex and ChatGPT Work. Lands in the next hour.",
+      "translation": "Codex 与 ChatGPT Work 付费用户将迎来一次新的额度重置，预计在接下来一小时内到来。",
+      "url": "https://x.com/thsottiaux/status/2079609157934886975",
+      "postedAt": "2026-07-21T16:47:15.000Z"
+    },
+    "outcome": "unverified",
+    "note": "目标时间按原帖发布时间加一小时记录。原帖没有提供精确分钟，且本次整理未找到独立的落地确认帖。",
+    "recordedAt": "2026-08-23T14:02:24.322Z",
+    "eventType": "announcement",
+    "resetType": "reset",
+    "timeBasis": "estimated"
+  },
+  {
+    "id": "reset-2026-07-18-weekend",
+    "targetAt": "2026-07-18T03:28:22.000Z",
+    "precision": "confirmed",
+    "originalTimezone": "UTC（X 机器时间戳）",
+    "originalTimeText": "Enjoy reset usage limits",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X",
+      "text": "Enjoy reset usage limits for all paid users for Codex and ChatGPT Work.",
+      "translation": "Codex 与 ChatGPT Work 的所有付费用户可以享用这次额度重置。",
+      "url": "https://x.com/thsottiaux/status/2078320950488297917",
+      "postedAt": "2026-07-18T03:28:22.000Z"
+    },
+    "outcome": "as_announced",
+    "note": "原帖将重置描述为已经可用，适用范围为付费用户。没有单独给出落地时刻，因此记录时间采用原帖发布时间。",
+    "recordedAt": "2026-08-23T14:02:24.322Z",
+    "eventType": "reset",
+    "resetType": "reset",
+    "timeBasis": "confirmation"
+  },
+  {
+    "id": "reset-2026-07-14-banked",
+    "targetAt": "2026-07-13T18:29:31.000Z",
+    "precision": "confirmed",
+    "originalTimezone": "UTC（X 机器时间戳）",
+    "originalTimeText": "We have added a banked reset",
+    "announcement": {
+      "source": "Tibo (@thsottiaux) / X",
+      "text": "We have added a banked reset to everyone's account to celebrate the milestone.",
+      "translation": "为庆祝里程碑，我们已经向每个人的账户添加了一次储备重置。",
+      "url": "https://x.com/thsottiaux/status/2076735790567338203",
+      "postedAt": "2026-07-13T18:29:31.000Z"
+    },
+    "outcome": "as_announced",
+    "note": "这是 banked reset，需要用户在桌面端或网页端自行使用以恢复每周额度。记录时间采用原帖发布时间。",
+    "recordedAt": "2026-08-23T14:02:24.322Z",
+    "eventType": "banked",
+    "resetType": "banked",
+    "timeBasis": "confirmation"
+  }
+]

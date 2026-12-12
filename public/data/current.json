@@ -1,0 +1,16 @@
+{
+  "kind": "reset_confirmed",
+  "status": "confirmed",
+  "resetAt": null,
+  "sourceTimezone": "UTC",
+  "originalTimeText": "2026-12-12T04:09:55.000Z",
+  "announcement": {
+    "source": "Tibo (@thsottiaux) / X",
+    "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
+    "url": "https://x.com/thsottiaux/status/2131602423676641488",
+    "postedAt": "2026-12-12T04:09:55.000Z",
+    "translation": "GPT-6.3 Astra 发布日快乐。重置已落地。"
+  },
+  "updatedAt": "2026-12-12T04:53:46.086Z",
+  "note": "Confirmation post time. Account availability may vary."
+}
