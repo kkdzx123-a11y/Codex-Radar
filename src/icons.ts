@@ -12,7 +12,7 @@ export {
 export const iconDefaults = {
   size: 18,
   weight: 'regular',
-  className: 'crw-icon',
+  className: 'radar-icon',
   'aria-hidden': true,
   focusable: false,
 } satisfies IconProps;

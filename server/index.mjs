@@ -81,7 +81,7 @@ for(const entry of readdirSync('dist',{recursive:true,withFileTypes:true})) {
   const file = join(entry.parentPath,entry.name);
   assets.set(file.slice(4).replaceAll('\\','/'),file);
 }
-const types = {'.js':'text/javascript','.css':'text/css','.svg':'image/svg+xml','.html':'text/html','.json':'application/json'};
+const types = {'.js':'text/javascript','.css':'text/css','.svg':'image/svg+xml','.html':'text/html','.json':'application/json','.webmanifest':'application/manifest+json'};
 async function route(req) {
   const url = new URL(req.url,origin);
   const path = url.pathname;
@@ -109,7 +109,10 @@ async function route(req) {
     const all = [...history,...archive.filter(x=>!known.has(x.id))];
     return json(path==='/api/status'?{current,latest,monitor,history:all.slice(0,6)}:all);
   }
-  const file = assets.get(/^\/(?:zh-CN\/|zh-TW\/)?(?:history\/)?$/.test(path)?'/index.html':path);
+  const file = assets.get(path.endsWith('/') ? path+'index.html' : path);
+  if (!file && assets.has(path+'/index.html')) return Response.redirect(new URL(path+'/',origin),302);
+  const guide = path.match(/^\/(zh-CN\/|zh-TW\/)?guides\//);
+  if (!file && guide) return Response.redirect(new URL('/'+(guide[1] ?? '')+'guides/',origin),302);
   if(!file) return json({},404);
   return new Response(readFileSync(file),{headers:{'content-type':types[extname(file)]||'application/octet-stream'}});
 }

@@ -4,7 +4,7 @@ self.addEventListener('push', (event) => {
   const path = /^\/(?:history\/)?$|^\/(?:zh-CN|zh-TW)\/(?:history\/)?$|^\/en\/(?:history\/)?$/.test(message.path ?? '') ? message.path : '/';
   event.waitUntil(self.registration.showNotification(message.title || 'Codex Radar', {
     body: message.body || '', icon: '/orbit.svg', badge: '/orbit.svg',
-    tag: message.eventId || 'crw-update', data: { path }, renotify: true,
+    tag: message.eventId || 'radar-update', data: { path }, renotify: true,
   }));
 });
 

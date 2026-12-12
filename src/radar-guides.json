@@ -1,0 +1,245 @@
+{
+  "zh-CN": {
+    "label": "资讯指南",
+    "intro": "从一条预告到额度恢复，读懂每个时间点的含义。",
+    "updates": "最新动态",
+    "open": "阅读指南",
+    "all": "全部指南",
+    "more": "继续阅读",
+    "archive": "查看历史",
+    "home": "查看重置动态",
+    "notify": "管理浏览器提醒",
+    "examples": [
+      "预告截止",
+      "发帖确认"
+    ],
+    "articles": [
+      [
+        "倒计时结束了，额度恢复了吗？",
+        "预告给出预计时间，确认帖记录公开进展。两者可能相差几分钟。",
+        [
+          "先看首页状态",
+          "看到倒计时，说明这次预告给出了时间。归零后如果还没有确认消息，首页会显示「等待确认」。没有具体时间的预告会显示「时间待公布」。"
+        ],
+        [
+          "用 12 月 12 日的记录对照",
+          "2026 年 12 月 12 日，预告给出的截止时间是北京时间 12:00。Tibo 在 12:09 发帖确认。它们相隔约九分钟，无法据此断定后台晚了九分钟才执行。"
+        ],
+        [
+          "再看自己的用量",
+          "打开历史日历，点选当天的预告和确认记录就能核对原帖。需要知道自己还能用多少时，请查看已登录账户的用量页面。"
+        ]
+      ],
+      [
+        "全局重置和储备额度怎么区分？",
+        "看清哪一类会自动生效，哪一类需要自己兑换。",
+        [
+          "全局重置",
+          "这类消息指向一次统一的额度调整。先看原帖有没有限定套餐或用户范围，再检查账户的剩余额度。"
+        ],
+        [
+          "储备重置",
+          "这类消息指向一份可留待之后兑换的机会。收到储备额度时，当前用量进度条可能完全没变。请在用量页面核对是否可用、适用范围和有效期。"
+        ],
+        [
+          "在日历里找记录",
+          "绿色标记对应全局重置，紫色对应储备重置。点选日期后，查看旁边的时间说明，分清预告、账号观察和公开确认。"
+        ]
+      ],
+      [
+        "怎样接收下一次重置提醒？",
+        "在常用浏览器订阅，换设备后单独设置。",
+        [
+          "在当前设备开启",
+          "回到首页，点击「开启重置提醒」，在浏览器弹窗中允许通知。按钮变成「关闭提醒」后，当前浏览器已完成订阅。"
+        ],
+        [
+          "已开启却没有收到",
+          "订阅只接收之后的新消息，不补发历史记录。请检查系统通知、浏览器的网站权限和勿扰模式。如果此前拒绝了请求，先在网站设置中恢复权限，再刷新首页。"
+        ],
+        [
+          "管理多台设备",
+          "电脑和手机分别保存订阅。在希望停止接收的浏览器上打开首页，点击「关闭提醒」。"
+        ]
+      ],
+      [
+        "如何判断消息是否及时？",
+        "分别查看最后检查时间、原帖时间和预计重置时间。",
+        [
+          "看最近一次检查",
+          "Codex Radar 每分钟检查一次 Codex Resets 收录的公开消息。上次检查时间表示成功读取数据的时刻，来源收录新帖也需要时间。"
+        ],
+        [
+          "遇到同步延迟",
+          "页面会保留最近的有效记录。点击刷新图标重新读取状态。如果仍显示延迟，可以打开原帖，核对作者、日期和后续回复。"
+        ],
+        [
+          "跨时区核对",
+          "简体中文用北京时间，繁体中文用台北时间，英文用 UTC。跨过午夜后，同一条记录可能出现在不同日期。对照原帖链接就能确认是否为同一条消息。"
+        ]
+      ]
+    ]
+  },
+  "zh-TW": {
+    "label": "資訊指南",
+    "intro": "從預告到額度恢復，讀懂每個時間點的意義。",
+    "updates": "最新動態",
+    "open": "閱讀指南",
+    "all": "全部指南",
+    "more": "繼續閱讀",
+    "archive": "查看歷史",
+    "home": "查看重置動態",
+    "notify": "管理瀏覽器提醒",
+    "examples": [
+      "預告截止",
+      "發文確認"
+    ],
+    "articles": [
+      [
+        "倒數結束了，額度恢復了嗎？",
+        "預告提供預計時間，確認文記錄公開進度。兩者可能相差幾分鐘。",
+        [
+          "先看首頁狀態",
+          "倒數代表這次預告提供了時間。歸零後若尚無確認消息，首頁會顯示「等待確認」。沒有具體時間的預告會顯示「時間待公布」。"
+        ],
+        [
+          "對照 12 月 12 日的記錄",
+          "2026 年 12 月 12 日，預告的截止時間是台北時間 12:00，Tibo 在 12:09 發文確認。兩者相隔約九分鐘，無法據此判定後台延遲了九分鐘。"
+        ],
+        [
+          "查看自己的用量",
+          "在歷史日曆點選當天的預告和確認記錄，核對原文。要確認剩餘額度，請查看已登入帳戶的用量頁面。"
+        ]
+      ],
+      [
+        "全域重置和儲備額度有何不同？",
+        "分辨自動生效與需要自行兌換的重置。",
+        [
+          "全域重置",
+          "這類消息指向一次統一的額度調整。先查看原文是否限定方案或使用者範圍，再核對帳戶的剩餘額度。"
+        ],
+        [
+          "儲備重置",
+          "這是一份可留待日後兌換的機會。收到時，目前的用量進度條可能沒有改變。請在用量頁面確認是否可用、適用範圍和期限。"
+        ],
+        [
+          "查日曆記錄",
+          "綠色代表全域重置，紫色代表儲備重置。選取日期後，查看時間說明，區分預告、帳戶觀察和公開確認。"
+        ]
+      ],
+      [
+        "怎麼接收下一次重置提醒？",
+        "在常用瀏覽器訂閱，換裝置後個別設定。",
+        [
+          "在目前裝置開啟",
+          "回到首頁，按下「開啟重置提醒」，在瀏覽器中允許通知。按鈕變成「關閉提醒」後即完成訂閱。"
+        ],
+        [
+          "已開啟卻沒收到",
+          "訂閱只接收後續新消息。請檢查系統通知、瀏覽器網站權限和勿擾模式。若曾拒絕，請先在網站設定中恢復權限，再重新整理首頁。"
+        ],
+        [
+          "管理多部裝置",
+          "電腦與手機各自儲存訂閱。在希望停止接收的瀏覽器開啟首頁，按下「關閉提醒」。"
+        ]
+      ],
+      [
+        "如何判斷消息是否即時？",
+        "分別查看最後檢查時間、發文時間與預計重置時間。",
+        [
+          "查看最近一次檢查",
+          "Codex Radar 每分鐘檢查一次 Codex Resets 收錄的公開消息。上次檢查代表成功讀取資料的時間，來源收錄新文也需要時間。"
+        ],
+        [
+          "遇到同步延遲",
+          "頁面會保留最近的有效記錄。按下重新整理圖示讀取狀態。如果仍顯示延遲，可以開啟原文，核對作者、日期與後續回覆。"
+        ],
+        [
+          "跨時區核對",
+          "簡體中文使用北京時間，繁體中文使用台北時間，英文使用 UTC。跨過午夜後，同一筆記錄可能出現在不同日期。可用原文連結確認是否為同一則消息。"
+        ]
+      ]
+    ]
+  },
+  "en": {
+    "label": "News & guides",
+    "intro": "Follow a reset from the first announcement to the confirmation post.",
+    "updates": "Latest updates",
+    "open": "Read guide",
+    "all": "All guides",
+    "more": "Keep reading",
+    "archive": "View history",
+    "home": "View reset status",
+    "notify": "Manage browser alerts",
+    "examples": [
+      "Deadline",
+      "Confirmed"
+    ],
+    "articles": [
+      [
+        "Did my limits reset when the countdown ended?",
+        "The deadline and the public confirmation can be minutes apart.",
+        [
+          "Check the status",
+          "A countdown means the announcement included a time. If it expires before a confirmation arrives, the status changes to “Awaiting confirmation”. An announcement without a deadline shows “Time pending”."
+        ],
+        [
+          "Compare the December 12 records",
+          "On December 12, 2026, the announced deadline was 04:00 UTC. Tibo posted the confirmation at 04:09 UTC. The nine-minute gap tells us when the news arrived. The exact execution time is unknown."
+        ],
+        [
+          "Check your own usage",
+          "Open the history calendar and select the date to compare both posts. For your remaining allowance, check the usage page of your signed-in account."
+        ]
+      ],
+      [
+        "Global or banked reset?",
+        "Find out when to check your balance and when to look for a credit.",
+        [
+          "Global resets",
+          "Eligible accounts receive an automatic adjustment. Check the original announcement for any plan restrictions before checking your usage."
+        ],
+        [
+          "Banked resets",
+          "A banked reset gives you a credit to redeem later. Your usage bar may stay exactly where it was. Check your usage page for availability, eligibility and expiry."
+        ],
+        [
+          "Read the calendar",
+          "Green marks global resets and purple marks banked credits. Select a day to see whether a time refers to an announcement, an observation or a confirmation."
+        ]
+      ],
+      [
+        "How do I get the next alert?",
+        "Subscribe in each browser where you want notifications.",
+        [
+          "Enable alerts",
+          "On the home page, choose “Get reset reminders” and allow notifications. When the button changes to “Turn off reminders”, this browser is subscribed."
+        ],
+        [
+          "If nothing arrives",
+          "Alerts cover new posts only. Check system notifications, site permissions and focus mode. If you previously blocked requests, update the site permission and reload the page."
+        ],
+        [
+          "Manage devices",
+          "Your phone and computer keep separate subscriptions. To stop notifications on one device, turn off reminders in that browser."
+        ]
+      ],
+      [
+        "How fresh is the latest update?",
+        "Compare the last check, the post time and the expected reset.",
+        [
+          "Check the timestamp",
+          "Codex Radar checks the Codex Resets feed every minute. Last check shows the last successful read. A new post may take longer to appear in the feed."
+        ],
+        [
+          "When sync is delayed",
+          "The last valid record stays visible. Use the refresh button to check again. If the delay continues, open the source post and check its date, author and replies."
+        ],
+        [
+          "Compare time zones",
+          "English uses UTC. Simplified and Traditional Chinese use Beijing and Taipei time respectively. Around midnight, the same event may appear on different dates. Match the source links to identify it."
+        ]
+      ]
+    ]
+  }
+}

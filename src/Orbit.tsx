@@ -18,7 +18,7 @@ async function read<T,>(path:string,signal:AbortSignal):Promise<T> {
 }
 
 export function useLive(full=false) {
-  const [data,setData] = useState<Snapshot|undefined>(()=>full ? window.__CRW_BOOTSTRAP__ : window.__ORBIT__ ?? window.__CRW_BOOTSTRAP__);
+  const [data,setData] = useState<Snapshot|undefined>(()=>full ? undefined : window.__ORBIT__);
   const [error,setError] = useState(false);
   const [busy,setBusy] = useState(false);
   const request = useRef<AbortController|null>(null);

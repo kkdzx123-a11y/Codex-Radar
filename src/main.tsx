@@ -4,7 +4,7 @@ import { Orbit, useLive } from './Orbit';
 import { eventTitle, timeLabel } from './history-meta';
 import { inspectPushState, withPushRegistration } from './push-state';
 import { ResetCalendar } from './ResetCalendar';
-import { IconContext, iconDefaults, ArrowClockwise, ArrowUp, ArrowUpRight, ArrowRight, Bell, BellSlash, CheckCircle, CaretDown, Clock, ClockCounterClockwise, Globe, List, Newspaper, X } from './icons';
+import { IconContext, iconDefaults, BookOpen, ArrowClockwise, ArrowUp, ArrowUpRight, ArrowRight, Bell, BellSlash, CheckCircle, CaretDown, Clock, ClockCounterClockwise, Globe, List, Newspaper, X } from './icons';
 import { StrictMode, useEffect, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import {
@@ -12,6 +12,7 @@ import {
   type Locale,
 } from './i18n';
 import './orbit.css';
+import { RadarGuides, guideUrl, guideName, guideTitle, topics } from './RadarGuides';
 
 
 type Status = 'monitoring' | 'estimated' | 'confirmed' | 'reached' | 'superseded';
@@ -27,11 +28,6 @@ export type HistoryRecord = HistoryMeta & {
   originalTimeText: string; announcement: Announcement; outcome: Outcome; note: string; recordedAt: string;
 };
 
-declare global {
-  interface Window {
-    __CRW_BOOTSTRAP__?: { current: CurrentReset; history: HistoryRecord[] };
-  }
-}
 
 const supportedLocales = new Set<Locale>(['en', 'zh-CN', 'zh-TW']);
 
@@ -41,7 +37,9 @@ function routeInfo() {
   const locale = candidate && supportedLocales.has(candidate) ? candidate : 'en';
   const remaining = candidate && supportedLocales.has(candidate) ? parts.slice(1) : parts;
   const isHistory = remaining[0] === 'history';
-  return {locale, isHistory, section: isHistory ? 'history' : 'current'};
+  const index = topics.indexOf(remaining[1]);
+  const section = remaining[0] === 'guides' ? 'guides' : isHistory ? 'history' : 'current';
+  return {locale, isHistory, section, index} as const;
 }
 
 function pagePath(locale: Locale, isHistory: boolean) {
@@ -60,12 +58,12 @@ function dateTime(value: string | null, locale: Locale, withSeconds = false) {
 }
 
 function App() {
-  const { locale, isHistory, section } = routeInfo();
+  const { locale, isHistory, section, index } = routeInfo();
   const copy = ui[locale];
   useEffect(() => {
     document.documentElement.lang = localeConfig[locale].htmlLang;
-    document.title = isHistory ? copy.titleHistory : copy.titleCurrent;
-  }, [copy,locale,isHistory]);
+    document.title = section === 'guides' ? guideTitle(locale,index) : isHistory ? copy.titleHistory : copy.titleCurrent;
+  }, [copy,locale,isHistory,section,index]);
   useEffect(() => {
     if (section !== 'current' || window.location.hash !== '#push-reminder') return;
     const frame = window.requestAnimationFrame(() => {
@@ -76,14 +74,14 @@ function App() {
 
   return <>
     <a className="skip-link" href="#content">{copy.skip}</a>
-    <Header locale={locale} active={isHistory ? 'history' : 'current'} />
-    {isHistory ? <HistoryPage locale={locale} /> : <Orbit locale={locale} reminder={<PushReminder locale={locale} compact />} />}
+    <Header locale={locale} active={section} index={index} />
+    {section==='guides' ? <RadarGuides locale={locale} index={index}/> : isHistory ? <HistoryPage locale={locale} /> : <Orbit locale={locale} reminder={<PushReminder locale={locale} compact />} />}
     <PageTools locale={locale} />
     <Footer locale={locale} />
   </>;
 }
 
-function Header({ locale, active }: { locale: Locale; active: 'current' | 'history' }) {
+function Header({ locale, active, index }: { locale: Locale; active: 'current' | 'history' | 'guides'; index:number }) {
   const copy = ui[locale];
   const selected = localeOptions.find((item) => item.code === locale)!;
   const isHistory = active === 'history';
@@ -126,6 +124,7 @@ function Header({ locale, active }: { locale: Locale; active: 'current' | 'histo
       <nav id="primary-navigation" className={mobileNavOpen ? 'mobile-nav-open' : ''} aria-label="Primary navigation">
         <a onClick={() => setMobileNavOpen(false)} className={active === 'current' ? 'active' : ''} href={pagePath(locale, false)} aria-current={active === 'current' ? 'page' : undefined}><Newspaper size={16} />{copy.navCurrent}</a>
         <a onClick={() => setMobileNavOpen(false)} className={active === 'history' ? 'active' : ''} href={pagePath(locale, true)} aria-current={active === 'history' ? 'page' : undefined}><ClockCounterClockwise size={16} />{copy.navHistory}</a>
+        <a onClick={() => setMobileNavOpen(false)} className={active === 'guides' ? 'active' : ''} href={guideUrl(locale)} aria-current={active === 'guides' ? 'page' : undefined}><BookOpen size={17}/>{guideName(locale)}</a>
       </nav>
       <details className="language-menu" ref={languageRef} onToggle={(event) => {
         if (event.currentTarget.open) setMobileNavOpen(false);
@@ -133,7 +132,7 @@ function Header({ locale, active }: { locale: Locale; active: 'current' | 'histo
         <summary aria-label={`${copy.language}: ${selected.label}`}><Globe size={19} aria-hidden="true" /><b className="language-full">{selected.label}</b><b className="language-short">{selected.shortLabel}</b><CaretDown size={13} aria-hidden="true" /></summary>
         <ul>
           {localeOptions.map((option) => <li key={option.code}>
-            <a href={pagePath(option.code, isHistory)} lang={localeConfig[option.code].htmlLang} aria-current={option.code === locale ? 'page' : undefined}>
+            <a href={active==='guides'?guideUrl(option.code,index):pagePath(option.code,isHistory)} lang={localeConfig[option.code].htmlLang} aria-current={option.code === locale ? 'page' : undefined}>
               <span>{option.label}</span>{option.code === locale && <CheckCircle size={16} aria-hidden="true" />}
             </a>
           </li>)}
@@ -157,6 +156,7 @@ function Header({ locale, active }: { locale: Locale; active: 'current' | 'histo
 
 type StoredPush = { endpoint: string; token: string };
 type PushState = 'loading' | 'unsupported' | 'off' | 'on' | 'denied' | 'busy' | 'unavailable' | 'error';
+// Retain the original browser key so existing subscribers can still opt out.
 const pushStorageKey = 'crw-push-subscription-v1';
 
 function applicationServerKey(value: string) {
@@ -403,7 +403,7 @@ function PageTools({ locale }: { locale: Locale }) {
 
 function Footer({locale}:{locale:Locale}) {
   return <footer className="orbit-footer">
-    <span>{locale==='en'?'Unofficial · Account availability may vary.':locale==='zh-CN'?'非官方追踪 · 个人额度以账户显示为准':'非官方追蹤 · 個人額度以帳戶顯示為準'}</span>
+    <span>© Codex Radar · {locale==='en'?'Unofficial · Account availability may vary.':locale==='zh-CN'?'非官方追踪 · 个人额度以账户显示为准':'非官方追蹤 · 個人額度以帳戶顯示為準'}</span>
     <span><a href="https://codex-resets.com/" target="_blank" rel="noreferrer">Codex Resets <ArrowUpRight size={13} /></a>
     <a href="https://github.com/kkdzx123-a11y/Codex-Radar" target="_blank" rel="noreferrer">GitHub <ArrowUpRight size={13}/></a></span>
   </footer>;
